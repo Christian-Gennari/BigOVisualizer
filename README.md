@@ -46,21 +46,6 @@ The visualizer is designed to **teach algorithmic thinking** and help you intern
 Choose algorithm or 0 for info: 4
 ````
 
-### Jump Search Output
-
-```text
-O(√n) — Jump Search
-
-Step 1: Jumping to index 6
-Step 2: Jumping to index 13
-Step 3: Jumping to index 20
-Step 4: Checking index 21
-Step 5: Checking index 22
-Step 6: Checking index 23
-
-Found 37 at index 23 after 6 steps.
-```
-
 ## ⚡ Visual Features
 
 * **UTF-8 Encoding Enabled** — supports emojis (ℹ️) and Unicode symbols.

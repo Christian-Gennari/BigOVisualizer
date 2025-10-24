@@ -1,0 +1,14 @@
+C:\Users\LENOVO\Documents\git-syncs\BigOVisualizer\bin\Debug\net9.0\BigOVisualizer.exe
+C:\Users\LENOVO\Documents\git-syncs\BigOVisualizer\bin\Debug\net9.0\BigOVisualizer.deps.json
+C:\Users\LENOVO\Documents\git-syncs\BigOVisualizer\bin\Debug\net9.0\BigOVisualizer.runtimeconfig.json
+C:\Users\LENOVO\Documents\git-syncs\BigOVisualizer\bin\Debug\net9.0\BigOVisualizer.dll
+C:\Users\LENOVO\Documents\git-syncs\BigOVisualizer\bin\Debug\net9.0\BigOVisualizer.pdb
+C:\Users\LENOVO\Documents\git-syncs\BigOVisualizer\obj\Debug\net9.0\BigOVisualizer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LENOVO\Documents\git-syncs\BigOVisualizer\obj\Debug\net9.0\BigOVisualizer.AssemblyInfoInputs.cache
+C:\Users\LENOVO\Documents\git-syncs\BigOVisualizer\obj\Debug\net9.0\BigOVisualizer.AssemblyInfo.cs
+C:\Users\LENOVO\Documents\git-syncs\BigOVisualizer\obj\Debug\net9.0\BigOVisualizer.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\Documents\git-syncs\BigOVisualizer\obj\Debug\net9.0\BigOVisualizer.dll
+C:\Users\LENOVO\Documents\git-syncs\BigOVisualizer\obj\Debug\net9.0\refint\BigOVisualizer.dll
+C:\Users\LENOVO\Documents\git-syncs\BigOVisualizer\obj\Debug\net9.0\BigOVisualizer.pdb
+C:\Users\LENOVO\Documents\git-syncs\BigOVisualizer\obj\Debug\net9.0\BigOVisualizer.genruntimeconfig.cache
+C:\Users\LENOVO\Documents\git-syncs\BigOVisualizer\obj\Debug\net9.0\ref\BigOVisualizer.dll

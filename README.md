@@ -1,7 +1,7 @@
 # 🔍 Big O Search Visualizer
 
 An interactive **C# (.NET)** console program that **visualizes how search algorithms scale** with time complexity.  
-Watch common searching methods — from constant-time access to quadratic pair search — unfold step by step with color-coded animations and adjustable delays.
+Watch common searching methods (from constant-time access to quadratic pair search) unfold step by step with color-coded animations and adjustable delays.
 
 ## 📘 Overview
 
